@@ -1,0 +1,18 @@
+{
+    "name": "Ashveil.View",
+    "rootNamespace": "Ashveil.View",
+    "references": [
+        "Ashveil.Core",
+        "Ashveil.Data",
+        "Ashveil.Logic"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
