@@ -3,6 +3,7 @@
     "rootNamespace": "Ashveil.Tests.EditMode",
     "references": [
         "Ashveil.Core",
+        "Ashveil.Data",
         "Ashveil.Logic",
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner"

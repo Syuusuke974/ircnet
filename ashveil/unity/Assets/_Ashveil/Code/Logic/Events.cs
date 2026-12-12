@@ -8,9 +8,9 @@ namespace Ashveil.Logic
     {
         public int AttackerId, TargetId;
         public int Damage;
-        public bool Critical, Excellent;
+        public bool Critical, Excellent, Blocked, Heavy;
         public int HitstopFrames;
-        public float X, Z;
+        public float X, Y, Z;
         /// <summary>Clé du FeelProfile de l'action (« leger », « lourd »…).</summary>
         public int FeelKey;
     }

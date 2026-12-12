@@ -4,6 +4,9 @@ namespace Ashveil.Data
 {
     public enum HitShape { Circle, Cone, Rect }
 
+    /// <summary>Trajectoire de la lame : de côté, de haut en bas (ou l'inverse), ou en tournoyant.</summary>
+    public enum SwingArc { Horizontal, Vertical, Spin }
+
     /// <summary>
     /// Frame data d'une action (coup du combo, étape de compétence, attaque de monstre).
     /// Tout est en frames de 1/60 s. Un designer règle un coup ici, sans toucher au code.
@@ -36,6 +39,25 @@ namespace Ashveil.Data
         public int hitstopFrames = 4;
         [Tooltip("Mouvement du lanceur pendant l'action, en mètres.")]
         public float lunge = 0.4f;
+
+        [Header("Lame et déplacement")]
+        public SwingArc swing = SwingArc.Horizontal;
+        [Tooltip("Angle de départ et d'arrivée de la lame, en degrés, relatif au regard (horizontal) ou à l'horizontale (vertical). Un tournoiement va de 0 à 360 × tours.")]
+        public float swingFromDegrees = 97f, swingToDegrees = -92f;
+        [Tooltip("Ruée pendant les frames actives, en mètres (Fente).")]
+        public float dash;
+        [Tooltip("Vitesse verticale donnée à la cible si « launches » est coché.")]
+        public float launchSpeed = 9f;
+        [Tooltip("Attraction des cibles vers le lanceur, en mètres par seconde (Tourbillon).")]
+        public float pull;
+        [Tooltip("Nombre de touches réparties sur les frames actives (0 = une seule).")]
+        [Min(0)] public int hits;
+        [Tooltip("Coup lourd : brise la garde frontale, son et tremblement renforcés.")]
+        public bool heavy;
+        [Tooltip("Image inversée de 3 frames à l'impact.")]
+        public bool impactFrame;
+        [Tooltip("La cible projetée rebondit contre le bord de l'arène.")]
+        public bool wallBounce;
 
         [Header("Esquive")]
         public bool isDodge;

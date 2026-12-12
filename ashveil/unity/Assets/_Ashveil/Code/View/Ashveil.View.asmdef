@@ -4,7 +4,8 @@
     "references": [
         "Ashveil.Core",
         "Ashveil.Data",
-        "Ashveil.Logic"
+        "Ashveil.Logic",
+        "Unity.InputSystem"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
@@ -13,6 +14,12 @@
     "precompiledReferences": [],
     "autoReferenced": true,
     "defineConstraints": [],
-    "versionDefines": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.0.0",
+            "define": "ASHVEIL_INPUT_SYSTEM"
+        }
+    ],
     "noEngineReferences": false
 }

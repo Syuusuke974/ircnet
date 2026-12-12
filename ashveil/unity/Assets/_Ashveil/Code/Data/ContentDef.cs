@@ -17,6 +17,13 @@ namespace Ashveil.Data
         public string DisplayName => displayName;
 
 #if UNITY_EDITOR
+        /// <summary>Pour les outils d'éditeur qui génèrent du contenu (exporteur de la vertical slice).</summary>
+        public void EditorSetIdentity(string newId, string newDisplayName)
+        {
+            id = newId;
+            displayName = newDisplayName;
+        }
+
         /// <summary>Appelé par le validateur de contenu avant chaque build. Retourne une erreur ou null.</summary>
         public virtual string Validate() => string.IsNullOrWhiteSpace(id) ? $"{name} : ContentId vide" : null;
 #endif

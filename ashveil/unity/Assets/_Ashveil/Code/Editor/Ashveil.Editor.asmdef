@@ -1,0 +1,21 @@
+{
+    "name": "Ashveil.Editor",
+    "rootNamespace": "Ashveil.Editor",
+    "references": [
+        "Ashveil.Core",
+        "Ashveil.Data",
+        "Ashveil.Logic",
+        "Ashveil.View"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

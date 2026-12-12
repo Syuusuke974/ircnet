@@ -18,6 +18,8 @@ namespace Ashveil.Data
         public ActionDef[] combo;
         public ActionDef comboFinisherDelayed;
         public ActionDef dodge;
+        [Tooltip("Riposte automatique après une esquive parfaite.")]
+        public ActionDef counter;
         public int dodgeCharges = 2;
         public int dodgeRechargeFrames = 90;
         public SkillDef[] skills = new SkillDef[4];

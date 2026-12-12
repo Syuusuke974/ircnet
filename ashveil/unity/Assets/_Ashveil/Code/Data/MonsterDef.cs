@@ -19,6 +19,17 @@ namespace Ashveil.Data
         [Tooltip("Garde frontale : part des dégâts bloqués de face (Gardien).")]
         [Range(0, 1)] public float frontGuard;
 
+        [Header("Gabarit")]
+        public float radius = 0.55f;
+        public float height = 1.2f;
+        [Tooltip("Masse relative : 1 = projeté normalement, 3 = lourd, 99 = inamovible.")]
+        public float mass = 1f;
+        [Tooltip("Super-armure : les coups ne l'interrompent pas.")]
+        public bool superArmor;
+
+        [Header("Comportement")]
+        [Tooltip("Archétype de cerveau de la vertical slice : Rodeur, Champi, Gardien, Chasseur, Reine, Ombre. Un nouveau monstre réutilise un archétype ; un nouvel archétype demande du code (ou un BehaviourDef, à venir).")]
+        public string brain = "Rodeur";
         public ActionDef[] attacks;
         public BehaviourDef behaviour;
         public LootTableDef loot;

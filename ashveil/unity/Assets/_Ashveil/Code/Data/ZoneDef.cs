@@ -18,6 +18,8 @@ namespace Ashveil.Data
     public struct Wave
     {
         public string name;
+        [Tooltip("Conseil affiché sous le titre de la vague.")]
+        public string subtitle;
         public SpawnEntry[] spawns;
     }
 
