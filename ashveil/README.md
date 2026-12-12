@@ -10,7 +10,7 @@ inspiré du *feeling* des MMORPG dark fantasy des années 2000. Univers 100 % or
 | `design/balance.py` | Modèle d'équilibrage : courbe d'XP, PV des monstres, simulation de l'amélioration +0→+15, tables de butin |
 | `design/balance.json` | Chiffres générés par le modèle, source unique pour le GDD et le futur prototype |
 | `prototype/index.html` | Prototype jouable web (Three.js) : Lame Écarlate, forêt de brume, 3 vagues, boss Mère-Ronces |
-| `unity/` | Projet Unity 6 : assemblies, Core, Data, Logic, combat de la vertical slice porté du prototype (simulation C# pure, View procédurale, scène `Sandbox_Combat`), 28 tests EditMode |
+| `unity/` | Projet Unity 6, à ouvrir directement depuis Unity Hub (configuration automatique) : assemblies, Core, Data, Logic, combat de la vertical slice porté du prototype (simulation C# pure, View procédurale, scène `Sandbox_Combat`), 28 tests EditMode |
 
 Le Game Design Document (livrable 1), l'architecture (livrable 2) et la roadmap (livrable 4) sont des documents Claude Docs ;
 les chiffres du GDD viennent de `balance.json`.

@@ -5,7 +5,9 @@
         "Ashveil.Core",
         "Ashveil.Data",
         "Ashveil.Logic",
-        "Ashveil.View"
+        "Ashveil.View",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
     ],
     "includePlatforms": [
         "Editor"

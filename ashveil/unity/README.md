@@ -6,16 +6,28 @@ prototype web** (`../prototype/index.html`) : Lame Écarlate, forêt de brume, 3
 
 ## Ouvrir et jouer
 
-1. Unity Hub → *New project* → modèle **Universal 3D** (Unity 6 LTS), puis copier le dossier
-   `Assets/` de ce dépôt dans le projet créé. (On peut aussi ouvrir ce dossier directement :
-   Unity crée `ProjectSettings/` et `Packages/` ; il faut alors ajouter URP et assigner un URP Asset.)
-2. Package Manager : **Input System** (recommandé, sinon l'ancien Input Manager sert de repli),
-   Test Framework (présent par défaut). Plus tard : Addressables, Netcode for GameObjects et Relay,
-   Adaptive Performance.
-3. Menu **Ashveil → Vertical slice → Jouer le combat**. La première fois, il exporte le contenu en
-   assets (`Assets/_Ashveil/Content/Slice/`), crée la scène `Scenes/Sandbox_Combat.unity`, l'ajoute
-   au build, puis lance Play.
-4. À l'écran titre : **Combattre** (3 vagues puis le boss) ou **Boss direct**.
+Ce dossier est un projet Unity complet (`Assets/`, `Packages/manifest.json`,
+`ProjectSettings/ProjectVersion.txt`) : il s'ouvre tel quel, sans rien copier.
+
+1. Unity Hub → **Add → Add project from disk** → choisir ce dossier (`ashveil/unity`).
+   Le projet vise Unity 6 LTS (6000.0) ; si une autre version de Unity 6 est installée, Hub propose
+   de l'utiliser et met à jour URP tout seul.
+2. Ouvrir le projet. Unity installe les paquets du manifeste (URP, Input System, Test Framework,
+   intégrations Visual Studio et Rider). Si Input System demande d'activer ses backends et de
+   redémarrer, accepter (l'ancien Input Manager reste un repli qui marche aussi).
+3. À la première ouverture, `Code/Editor/ProjectBootstrap.cs` configure le projet :
+   - crée et active le pipeline URP (`_Ashveil/Settings/Ashveil_URP.asset`) ;
+   - exporte le contenu du prototype en assets (`_Ashveil/Content/Slice/`) ;
+   - crée la scène `Scenes/Sandbox_Combat.unity`, l'ajoute au build et l'ouvre.
+
+   Chaque étape est sautée si son résultat existe déjà.
+4. **Play**, puis à l'écran titre : **Combattre** (3 vagues puis le boss) ou **Boss direct**.
+   Le menu **Ashveil → Vertical slice → Jouer le combat** fait la même chose depuis n'importe quelle scène.
+
+Unity crée au passage les fichiers `.meta`, `Packages/packages-lock.json` et le reste de
+`ProjectSettings/` : ils sont à committer. `Library/`, `Temp/`, `Logs/` et `UserSettings/` sont ignorés.
+
+Plus tard : Addressables, Netcode for GameObjects et Relay, Adaptive Performance.
 
 Tests : *Window → General → Test Runner → EditMode → Run All* (28 tests).
 
@@ -48,7 +60,7 @@ Avec l'ancien Input Manager, Unity lit les caractères : en AZERTY, utiliser les
 | `Code/View/Feel` | `FeelDirector`, `CameraShake` |
 | `Code/Platform` | `AdaptiveQuality` (images/s sur 5 s + thermique) |
 | `Code/Boot` | `GameBootstrap`, racine de composition du jeu complet |
-| `Code/Editor` | menus « Ashveil → Vertical slice » : export du contenu, création de la scène |
+| `Code/Editor` | `ProjectBootstrap` (configuration à la première ouverture) ; menus « Ashveil → Vertical slice » : export du contenu, création de la scène |
 | `Art/Shaders` | `AshveilToon` (3 bandes, liseré, contour en coque inversée, flash de coup) et `AshveilFx` (effets transparents) ; une sous-passe URP et une sous-passe pipeline intégré |
 | `Tests/EditMode` | 28 tests : formules, amélioration comparée à `design/balance.json`, Core, combat (combo, esquive parfaite, posture et exécution, Couperet, phase 2, déterminisme, bot sur 10 graines), aller-retour contenu ↔ assets |
 
@@ -85,5 +97,8 @@ Une partie se rejoue à l'identique avec la même graine et les mêmes `InputCom
 - **Tout le code** (View, Editor, tests compris) compile contre les assemblies de référence de Unity
   2021.3 (API identique à Unity 6 pour ce qui est utilisé), avec l'Input System, avec l'ancien Input
   Manager, et en build joueur sans éditeur.
+- **Projet** : `Packages/manifest.json` et `ProjectBootstrap` ont été écrits sans pouvoir joindre le
+  registre de paquets Unity : les versions sont celles de Unity 6000.0 LTS, que Unity remonte
+  d'elle-même pour une version plus récente.
 - **Pas encore fait** : ouvrir le projet dans Unity 6. Les shaders, le rendu, les poses et la
   prise en main n'ont donc pas été vus à l'écran ; c'est la prochaine étape.
