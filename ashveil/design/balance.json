@@ -1,0 +1,2667 @@
+{
+ "xp": [
+  {
+   "level": 1,
+   "xp_to_next": 120,
+   "mob_xp": 12,
+   "cum_hours": 0.01
+  },
+  {
+   "level": 2,
+   "xp_to_next": 140,
+   "mob_xp": 14,
+   "cum_hours": 0.03
+  },
+  {
+   "level": 3,
+   "xp_to_next": 150,
+   "mob_xp": 15,
+   "cum_hours": 0.04
+  },
+  {
+   "level": 4,
+   "xp_to_next": 170,
+   "mob_xp": 17,
+   "cum_hours": 0.06
+  },
+  {
+   "level": 5,
+   "xp_to_next": 200,
+   "mob_xp": 19,
+   "cum_hours": 0.07
+  },
+  {
+   "level": 6,
+   "xp_to_next": 220,
+   "mob_xp": 21,
+   "cum_hours": 0.08
+  },
+  {
+   "level": 7,
+   "xp_to_next": 240,
+   "mob_xp": 23,
+   "cum_hours": 0.1
+  },
+  {
+   "level": 8,
+   "xp_to_next": 270,
+   "mob_xp": 25,
+   "cum_hours": 0.11
+  },
+  {
+   "level": 9,
+   "xp_to_next": 310,
+   "mob_xp": 28,
+   "cum_hours": 0.13
+  },
+  {
+   "level": 10,
+   "xp_to_next": 330,
+   "mob_xp": 30,
+   "cum_hours": 0.14
+  },
+  {
+   "level": 11,
+   "xp_to_next": 360,
+   "mob_xp": 32,
+   "cum_hours": 0.16
+  },
+  {
+   "level": 12,
+   "xp_to_next": 390,
+   "mob_xp": 34,
+   "cum_hours": 0.18
+  },
+  {
+   "level": 13,
+   "xp_to_next": 430,
+   "mob_xp": 37,
+   "cum_hours": 0.19
+  },
+  {
+   "level": 14,
+   "xp_to_next": 460,
+   "mob_xp": 39,
+   "cum_hours": 0.21
+  },
+  {
+   "level": 15,
+   "xp_to_next": 500,
+   "mob_xp": 42,
+   "cum_hours": 0.23
+  },
+  {
+   "level": 16,
+   "xp_to_next": 530,
+   "mob_xp": 44,
+   "cum_hours": 0.24
+  },
+  {
+   "level": 17,
+   "xp_to_next": 580,
+   "mob_xp": 47,
+   "cum_hours": 0.26
+  },
+  {
+   "level": 18,
+   "xp_to_next": 610,
+   "mob_xp": 49,
+   "cum_hours": 0.28
+  },
+  {
+   "level": 19,
+   "xp_to_next": 660,
+   "mob_xp": 52,
+   "cum_hours": 0.29
+  },
+  {
+   "level": 20,
+   "xp_to_next": 700,
+   "mob_xp": 54,
+   "cum_hours": 0.31
+  },
+  {
+   "level": 21,
+   "xp_to_next": 750,
+   "mob_xp": 57,
+   "cum_hours": 0.33
+  },
+  {
+   "level": 22,
+   "xp_to_next": 800,
+   "mob_xp": 60,
+   "cum_hours": 0.35
+  },
+  {
+   "level": 23,
+   "xp_to_next": 830,
+   "mob_xp": 62,
+   "cum_hours": 0.37
+  },
+  {
+   "level": 24,
+   "xp_to_next": 890,
+   "mob_xp": 65,
+   "cum_hours": 0.39
+  },
+  {
+   "level": 25,
+   "xp_to_next": 940,
+   "mob_xp": 68,
+   "cum_hours": 0.41
+  },
+  {
+   "level": 26,
+   "xp_to_next": 1000,
+   "mob_xp": 71,
+   "cum_hours": 0.43
+  },
+  {
+   "level": 27,
+   "xp_to_next": 1000,
+   "mob_xp": 73,
+   "cum_hours": 0.44
+  },
+  {
+   "level": 28,
+   "xp_to_next": 1100,
+   "mob_xp": 76,
+   "cum_hours": 0.46
+  },
+  {
+   "level": 29,
+   "xp_to_next": 1200,
+   "mob_xp": 79,
+   "cum_hours": 0.49
+  },
+  {
+   "level": 30,
+   "xp_to_next": 1200,
+   "mob_xp": 82,
+   "cum_hours": 0.51
+  },
+  {
+   "level": 31,
+   "xp_to_next": 1300,
+   "mob_xp": 85,
+   "cum_hours": 0.53
+  },
+  {
+   "level": 32,
+   "xp_to_next": 1400,
+   "mob_xp": 88,
+   "cum_hours": 0.55
+  },
+  {
+   "level": 33,
+   "xp_to_next": 1400,
+   "mob_xp": 91,
+   "cum_hours": 0.57
+  },
+  {
+   "level": 34,
+   "xp_to_next": 1500,
+   "mob_xp": 94,
+   "cum_hours": 0.59
+  },
+  {
+   "level": 35,
+   "xp_to_next": 1600,
+   "mob_xp": 97,
+   "cum_hours": 0.62
+  },
+  {
+   "level": 36,
+   "xp_to_next": 1600,
+   "mob_xp": 100,
+   "cum_hours": 0.64
+  },
+  {
+   "level": 37,
+   "xp_to_next": 1700,
+   "mob_xp": 103,
+   "cum_hours": 0.66
+  },
+  {
+   "level": 38,
+   "xp_to_next": 1800,
+   "mob_xp": 106,
+   "cum_hours": 0.68
+  },
+  {
+   "level": 39,
+   "xp_to_next": 1900,
+   "mob_xp": 109,
+   "cum_hours": 0.71
+  },
+  {
+   "level": 40,
+   "xp_to_next": 1900,
+   "mob_xp": 112,
+   "cum_hours": 0.73
+  },
+  {
+   "level": 41,
+   "xp_to_next": 2000,
+   "mob_xp": 116,
+   "cum_hours": 0.76
+  },
+  {
+   "level": 42,
+   "xp_to_next": 2100,
+   "mob_xp": 119,
+   "cum_hours": 0.78
+  },
+  {
+   "level": 43,
+   "xp_to_next": 2200,
+   "mob_xp": 122,
+   "cum_hours": 0.81
+  },
+  {
+   "level": 44,
+   "xp_to_next": 2300,
+   "mob_xp": 125,
+   "cum_hours": 0.83
+  },
+  {
+   "level": 45,
+   "xp_to_next": 2400,
+   "mob_xp": 128,
+   "cum_hours": 0.86
+  },
+  {
+   "level": 46,
+   "xp_to_next": 2500,
+   "mob_xp": 132,
+   "cum_hours": 0.88
+  },
+  {
+   "level": 47,
+   "xp_to_next": 2600,
+   "mob_xp": 135,
+   "cum_hours": 0.91
+  },
+  {
+   "level": 48,
+   "xp_to_next": 2700,
+   "mob_xp": 138,
+   "cum_hours": 0.94
+  },
+  {
+   "level": 49,
+   "xp_to_next": 2800,
+   "mob_xp": 142,
+   "cum_hours": 0.96
+  },
+  {
+   "level": 50,
+   "xp_to_next": 2900,
+   "mob_xp": 145,
+   "cum_hours": 0.99
+  },
+  {
+   "level": 51,
+   "xp_to_next": 3000,
+   "mob_xp": 148,
+   "cum_hours": 1.02
+  },
+  {
+   "level": 52,
+   "xp_to_next": 3100,
+   "mob_xp": 152,
+   "cum_hours": 1.05
+  },
+  {
+   "level": 53,
+   "xp_to_next": 3200,
+   "mob_xp": 155,
+   "cum_hours": 1.08
+  },
+  {
+   "level": 54,
+   "xp_to_next": 3400,
+   "mob_xp": 159,
+   "cum_hours": 1.11
+  },
+  {
+   "level": 55,
+   "xp_to_next": 3500,
+   "mob_xp": 162,
+   "cum_hours": 1.14
+  },
+  {
+   "level": 56,
+   "xp_to_next": 3600,
+   "mob_xp": 166,
+   "cum_hours": 1.17
+  },
+  {
+   "level": 57,
+   "xp_to_next": 3800,
+   "mob_xp": 169,
+   "cum_hours": 1.2
+  },
+  {
+   "level": 58,
+   "xp_to_next": 3900,
+   "mob_xp": 173,
+   "cum_hours": 1.23
+  },
+  {
+   "level": 59,
+   "xp_to_next": 4000,
+   "mob_xp": 176,
+   "cum_hours": 1.26
+  },
+  {
+   "level": 60,
+   "xp_to_next": 4200,
+   "mob_xp": 180,
+   "cum_hours": 1.29
+  },
+  {
+   "level": 61,
+   "xp_to_next": 4300,
+   "mob_xp": 183,
+   "cum_hours": 1.33
+  },
+  {
+   "level": 62,
+   "xp_to_next": 4500,
+   "mob_xp": 187,
+   "cum_hours": 1.36
+  },
+  {
+   "level": 63,
+   "xp_to_next": 4600,
+   "mob_xp": 191,
+   "cum_hours": 1.39
+  },
+  {
+   "level": 64,
+   "xp_to_next": 4800,
+   "mob_xp": 194,
+   "cum_hours": 1.43
+  },
+  {
+   "level": 65,
+   "xp_to_next": 4900,
+   "mob_xp": 198,
+   "cum_hours": 1.46
+  },
+  {
+   "level": 66,
+   "xp_to_next": 5100,
+   "mob_xp": 202,
+   "cum_hours": 1.5
+  },
+  {
+   "level": 67,
+   "xp_to_next": 5300,
+   "mob_xp": 205,
+   "cum_hours": 1.53
+  },
+  {
+   "level": 68,
+   "xp_to_next": 5500,
+   "mob_xp": 209,
+   "cum_hours": 1.57
+  },
+  {
+   "level": 69,
+   "xp_to_next": 5600,
+   "mob_xp": 213,
+   "cum_hours": 1.61
+  },
+  {
+   "level": 70,
+   "xp_to_next": 5800,
+   "mob_xp": 216,
+   "cum_hours": 1.64
+  },
+  {
+   "level": 71,
+   "xp_to_next": 6000,
+   "mob_xp": 220,
+   "cum_hours": 1.68
+  },
+  {
+   "level": 72,
+   "xp_to_next": 6200,
+   "mob_xp": 224,
+   "cum_hours": 1.72
+  },
+  {
+   "level": 73,
+   "xp_to_next": 6400,
+   "mob_xp": 228,
+   "cum_hours": 1.76
+  },
+  {
+   "level": 74,
+   "xp_to_next": 6600,
+   "mob_xp": 231,
+   "cum_hours": 1.8
+  },
+  {
+   "level": 75,
+   "xp_to_next": 6800,
+   "mob_xp": 235,
+   "cum_hours": 1.84
+  },
+  {
+   "level": 76,
+   "xp_to_next": 7000,
+   "mob_xp": 239,
+   "cum_hours": 1.88
+  },
+  {
+   "level": 77,
+   "xp_to_next": 7200,
+   "mob_xp": 243,
+   "cum_hours": 1.92
+  },
+  {
+   "level": 78,
+   "xp_to_next": 7500,
+   "mob_xp": 247,
+   "cum_hours": 1.96
+  },
+  {
+   "level": 79,
+   "xp_to_next": 7700,
+   "mob_xp": 251,
+   "cum_hours": 2.01
+  },
+  {
+   "level": 80,
+   "xp_to_next": 7900,
+   "mob_xp": 255,
+   "cum_hours": 2.05
+  },
+  {
+   "level": 81,
+   "xp_to_next": 8200,
+   "mob_xp": 259,
+   "cum_hours": 2.09
+  },
+  {
+   "level": 82,
+   "xp_to_next": 8400,
+   "mob_xp": 262,
+   "cum_hours": 2.14
+  },
+  {
+   "level": 83,
+   "xp_to_next": 8700,
+   "mob_xp": 266,
+   "cum_hours": 2.18
+  },
+  {
+   "level": 84,
+   "xp_to_next": 8900,
+   "mob_xp": 270,
+   "cum_hours": 2.23
+  },
+  {
+   "level": 85,
+   "xp_to_next": 9200,
+   "mob_xp": 274,
+   "cum_hours": 2.27
+  },
+  {
+   "level": 86,
+   "xp_to_next": 9500,
+   "mob_xp": 278,
+   "cum_hours": 2.32
+  },
+  {
+   "level": 87,
+   "xp_to_next": 9700,
+   "mob_xp": 282,
+   "cum_hours": 2.37
+  },
+  {
+   "level": 88,
+   "xp_to_next": 10000,
+   "mob_xp": 286,
+   "cum_hours": 2.42
+  },
+  {
+   "level": 89,
+   "xp_to_next": 10000,
+   "mob_xp": 290,
+   "cum_hours": 2.47
+  },
+  {
+   "level": 90,
+   "xp_to_next": 11000,
+   "mob_xp": 294,
+   "cum_hours": 2.52
+  },
+  {
+   "level": 91,
+   "xp_to_next": 11000,
+   "mob_xp": 298,
+   "cum_hours": 2.57
+  },
+  {
+   "level": 92,
+   "xp_to_next": 11000,
+   "mob_xp": 303,
+   "cum_hours": 2.62
+  },
+  {
+   "level": 93,
+   "xp_to_next": 12000,
+   "mob_xp": 307,
+   "cum_hours": 2.67
+  },
+  {
+   "level": 94,
+   "xp_to_next": 12000,
+   "mob_xp": 311,
+   "cum_hours": 2.73
+  },
+  {
+   "level": 95,
+   "xp_to_next": 12000,
+   "mob_xp": 315,
+   "cum_hours": 2.78
+  },
+  {
+   "level": 96,
+   "xp_to_next": 13000,
+   "mob_xp": 319,
+   "cum_hours": 2.84
+  },
+  {
+   "level": 97,
+   "xp_to_next": 13000,
+   "mob_xp": 323,
+   "cum_hours": 2.89
+  },
+  {
+   "level": 98,
+   "xp_to_next": 13000,
+   "mob_xp": 327,
+   "cum_hours": 2.95
+  },
+  {
+   "level": 99,
+   "xp_to_next": 14000,
+   "mob_xp": 332,
+   "cum_hours": 3.01
+  },
+  {
+   "level": 100,
+   "xp_to_next": 14000,
+   "mob_xp": 336,
+   "cum_hours": 3.07
+  },
+  {
+   "level": 101,
+   "xp_to_next": 14000,
+   "mob_xp": 340,
+   "cum_hours": 3.12
+  },
+  {
+   "level": 102,
+   "xp_to_next": 15000,
+   "mob_xp": 344,
+   "cum_hours": 3.18
+  },
+  {
+   "level": 103,
+   "xp_to_next": 15000,
+   "mob_xp": 348,
+   "cum_hours": 3.24
+  },
+  {
+   "level": 104,
+   "xp_to_next": 16000,
+   "mob_xp": 353,
+   "cum_hours": 3.31
+  },
+  {
+   "level": 105,
+   "xp_to_next": 16000,
+   "mob_xp": 357,
+   "cum_hours": 3.37
+  },
+  {
+   "level": 106,
+   "xp_to_next": 16000,
+   "mob_xp": 361,
+   "cum_hours": 3.43
+  },
+  {
+   "level": 107,
+   "xp_to_next": 17000,
+   "mob_xp": 365,
+   "cum_hours": 3.49
+  },
+  {
+   "level": 108,
+   "xp_to_next": 17000,
+   "mob_xp": 370,
+   "cum_hours": 3.56
+  },
+  {
+   "level": 109,
+   "xp_to_next": 18000,
+   "mob_xp": 374,
+   "cum_hours": 3.63
+  },
+  {
+   "level": 110,
+   "xp_to_next": 18000,
+   "mob_xp": 378,
+   "cum_hours": 3.69
+  },
+  {
+   "level": 111,
+   "xp_to_next": 19000,
+   "mob_xp": 383,
+   "cum_hours": 3.76
+  },
+  {
+   "level": 112,
+   "xp_to_next": 19000,
+   "mob_xp": 387,
+   "cum_hours": 3.83
+  },
+  {
+   "level": 113,
+   "xp_to_next": 20000,
+   "mob_xp": 391,
+   "cum_hours": 3.9
+  },
+  {
+   "level": 114,
+   "xp_to_next": 20000,
+   "mob_xp": 396,
+   "cum_hours": 3.97
+  },
+  {
+   "level": 115,
+   "xp_to_next": 21000,
+   "mob_xp": 400,
+   "cum_hours": 4.04
+  },
+  {
+   "level": 116,
+   "xp_to_next": 21000,
+   "mob_xp": 405,
+   "cum_hours": 4.11
+  },
+  {
+   "level": 117,
+   "xp_to_next": 22000,
+   "mob_xp": 409,
+   "cum_hours": 4.19
+  },
+  {
+   "level": 118,
+   "xp_to_next": 22000,
+   "mob_xp": 413,
+   "cum_hours": 4.26
+  },
+  {
+   "level": 119,
+   "xp_to_next": 23000,
+   "mob_xp": 418,
+   "cum_hours": 4.34
+  },
+  {
+   "level": 120,
+   "xp_to_next": 24000,
+   "mob_xp": 422,
+   "cum_hours": 4.42
+  },
+  {
+   "level": 121,
+   "xp_to_next": 24000,
+   "mob_xp": 427,
+   "cum_hours": 4.5
+  },
+  {
+   "level": 122,
+   "xp_to_next": 25000,
+   "mob_xp": 431,
+   "cum_hours": 4.58
+  },
+  {
+   "level": 123,
+   "xp_to_next": 26000,
+   "mob_xp": 436,
+   "cum_hours": 4.66
+  },
+  {
+   "level": 124,
+   "xp_to_next": 26000,
+   "mob_xp": 440,
+   "cum_hours": 4.74
+  },
+  {
+   "level": 125,
+   "xp_to_next": 27000,
+   "mob_xp": 445,
+   "cum_hours": 4.83
+  },
+  {
+   "level": 126,
+   "xp_to_next": 27000,
+   "mob_xp": 449,
+   "cum_hours": 4.91
+  },
+  {
+   "level": 127,
+   "xp_to_next": 28000,
+   "mob_xp": 454,
+   "cum_hours": 5.0
+  },
+  {
+   "level": 128,
+   "xp_to_next": 29000,
+   "mob_xp": 458,
+   "cum_hours": 5.08
+  },
+  {
+   "level": 129,
+   "xp_to_next": 30000,
+   "mob_xp": 463,
+   "cum_hours": 5.17
+  },
+  {
+   "level": 130,
+   "xp_to_next": 30000,
+   "mob_xp": 467,
+   "cum_hours": 5.26
+  },
+  {
+   "level": 131,
+   "xp_to_next": 31000,
+   "mob_xp": 472,
+   "cum_hours": 5.35
+  },
+  {
+   "level": 132,
+   "xp_to_next": 32000,
+   "mob_xp": 477,
+   "cum_hours": 5.45
+  },
+  {
+   "level": 133,
+   "xp_to_next": 33000,
+   "mob_xp": 481,
+   "cum_hours": 5.54
+  },
+  {
+   "level": 134,
+   "xp_to_next": 33000,
+   "mob_xp": 486,
+   "cum_hours": 5.64
+  },
+  {
+   "level": 135,
+   "xp_to_next": 34000,
+   "mob_xp": 490,
+   "cum_hours": 5.73
+  },
+  {
+   "level": 136,
+   "xp_to_next": 35000,
+   "mob_xp": 495,
+   "cum_hours": 5.83
+  },
+  {
+   "level": 137,
+   "xp_to_next": 36000,
+   "mob_xp": 500,
+   "cum_hours": 5.93
+  },
+  {
+   "level": 138,
+   "xp_to_next": 37000,
+   "mob_xp": 504,
+   "cum_hours": 6.03
+  },
+  {
+   "level": 139,
+   "xp_to_next": 38000,
+   "mob_xp": 509,
+   "cum_hours": 6.14
+  },
+  {
+   "level": 140,
+   "xp_to_next": 39000,
+   "mob_xp": 514,
+   "cum_hours": 6.24
+  },
+  {
+   "level": 141,
+   "xp_to_next": 40000,
+   "mob_xp": 518,
+   "cum_hours": 6.35
+  },
+  {
+   "level": 142,
+   "xp_to_next": 41000,
+   "mob_xp": 523,
+   "cum_hours": 6.46
+  },
+  {
+   "level": 143,
+   "xp_to_next": 42000,
+   "mob_xp": 528,
+   "cum_hours": 6.57
+  },
+  {
+   "level": 144,
+   "xp_to_next": 42000,
+   "mob_xp": 532,
+   "cum_hours": 6.68
+  },
+  {
+   "level": 145,
+   "xp_to_next": 43000,
+   "mob_xp": 537,
+   "cum_hours": 6.79
+  },
+  {
+   "level": 146,
+   "xp_to_next": 45000,
+   "mob_xp": 542,
+   "cum_hours": 6.9
+  },
+  {
+   "level": 147,
+   "xp_to_next": 46000,
+   "mob_xp": 547,
+   "cum_hours": 7.02
+  },
+  {
+   "level": 148,
+   "xp_to_next": 47000,
+   "mob_xp": 552,
+   "cum_hours": 7.14
+  },
+  {
+   "level": 149,
+   "xp_to_next": 48000,
+   "mob_xp": 556,
+   "cum_hours": 7.26
+  },
+  {
+   "level": 150,
+   "xp_to_next": 49000,
+   "mob_xp": 561,
+   "cum_hours": 7.38
+  },
+  {
+   "level": 151,
+   "xp_to_next": 50000,
+   "mob_xp": 566,
+   "cum_hours": 7.5
+  },
+  {
+   "level": 152,
+   "xp_to_next": 51000,
+   "mob_xp": 571,
+   "cum_hours": 7.63
+  },
+  {
+   "level": 153,
+   "xp_to_next": 52000,
+   "mob_xp": 575,
+   "cum_hours": 7.75
+  },
+  {
+   "level": 154,
+   "xp_to_next": 54000,
+   "mob_xp": 580,
+   "cum_hours": 7.88
+  },
+  {
+   "level": 155,
+   "xp_to_next": 55000,
+   "mob_xp": 585,
+   "cum_hours": 8.01
+  },
+  {
+   "level": 156,
+   "xp_to_next": 56000,
+   "mob_xp": 590,
+   "cum_hours": 8.15
+  },
+  {
+   "level": 157,
+   "xp_to_next": 57000,
+   "mob_xp": 595,
+   "cum_hours": 8.28
+  },
+  {
+   "level": 158,
+   "xp_to_next": 59000,
+   "mob_xp": 600,
+   "cum_hours": 8.41
+  },
+  {
+   "level": 159,
+   "xp_to_next": 60000,
+   "mob_xp": 605,
+   "cum_hours": 8.55
+  },
+  {
+   "level": 160,
+   "xp_to_next": 62000,
+   "mob_xp": 610,
+   "cum_hours": 8.69
+  },
+  {
+   "level": 161,
+   "xp_to_next": 63000,
+   "mob_xp": 614,
+   "cum_hours": 8.84
+  },
+  {
+   "level": 162,
+   "xp_to_next": 64000,
+   "mob_xp": 619,
+   "cum_hours": 8.98
+  },
+  {
+   "level": 163,
+   "xp_to_next": 66000,
+   "mob_xp": 624,
+   "cum_hours": 9.13
+  },
+  {
+   "level": 164,
+   "xp_to_next": 67000,
+   "mob_xp": 629,
+   "cum_hours": 9.27
+  },
+  {
+   "level": 165,
+   "xp_to_next": 69000,
+   "mob_xp": 634,
+   "cum_hours": 9.43
+  },
+  {
+   "level": 166,
+   "xp_to_next": 70000,
+   "mob_xp": 639,
+   "cum_hours": 9.58
+  },
+  {
+   "level": 167,
+   "xp_to_next": 72000,
+   "mob_xp": 644,
+   "cum_hours": 9.73
+  },
+  {
+   "level": 168,
+   "xp_to_next": 74000,
+   "mob_xp": 649,
+   "cum_hours": 9.89
+  },
+  {
+   "level": 169,
+   "xp_to_next": 75000,
+   "mob_xp": 654,
+   "cum_hours": 10.05
+  },
+  {
+   "level": 170,
+   "xp_to_next": 77000,
+   "mob_xp": 659,
+   "cum_hours": 10.21
+  },
+  {
+   "level": 171,
+   "xp_to_next": 79000,
+   "mob_xp": 664,
+   "cum_hours": 10.38
+  },
+  {
+   "level": 172,
+   "xp_to_next": 81000,
+   "mob_xp": 669,
+   "cum_hours": 10.55
+  },
+  {
+   "level": 173,
+   "xp_to_next": 82000,
+   "mob_xp": 674,
+   "cum_hours": 10.72
+  },
+  {
+   "level": 174,
+   "xp_to_next": 84000,
+   "mob_xp": 679,
+   "cum_hours": 10.89
+  },
+  {
+   "level": 175,
+   "xp_to_next": 86000,
+   "mob_xp": 684,
+   "cum_hours": 11.06
+  },
+  {
+   "level": 176,
+   "xp_to_next": 88000,
+   "mob_xp": 689,
+   "cum_hours": 11.24
+  },
+  {
+   "level": 177,
+   "xp_to_next": 90000,
+   "mob_xp": 694,
+   "cum_hours": 11.42
+  },
+  {
+   "level": 178,
+   "xp_to_next": 92000,
+   "mob_xp": 699,
+   "cum_hours": 11.6
+  },
+  {
+   "level": 179,
+   "xp_to_next": 94000,
+   "mob_xp": 704,
+   "cum_hours": 11.79
+  },
+  {
+   "level": 180,
+   "xp_to_next": 96000,
+   "mob_xp": 709,
+   "cum_hours": 11.98
+  },
+  {
+   "level": 181,
+   "xp_to_next": 98000,
+   "mob_xp": 715,
+   "cum_hours": 12.17
+  },
+  {
+   "level": 182,
+   "xp_to_next": 100000,
+   "mob_xp": 720,
+   "cum_hours": 12.36
+  },
+  {
+   "level": 183,
+   "xp_to_next": 100000,
+   "mob_xp": 725,
+   "cum_hours": 12.55
+  },
+  {
+   "level": 184,
+   "xp_to_next": 100000,
+   "mob_xp": 730,
+   "cum_hours": 12.74
+  },
+  {
+   "level": 185,
+   "xp_to_next": 110000,
+   "mob_xp": 735,
+   "cum_hours": 12.95
+  },
+  {
+   "level": 186,
+   "xp_to_next": 110000,
+   "mob_xp": 740,
+   "cum_hours": 13.16
+  },
+  {
+   "level": 187,
+   "xp_to_next": 110000,
+   "mob_xp": 745,
+   "cum_hours": 13.36
+  },
+  {
+   "level": 188,
+   "xp_to_next": 110000,
+   "mob_xp": 751,
+   "cum_hours": 13.56
+  },
+  {
+   "level": 189,
+   "xp_to_next": 120000,
+   "mob_xp": 756,
+   "cum_hours": 13.78
+  },
+  {
+   "level": 190,
+   "xp_to_next": 120000,
+   "mob_xp": 761,
+   "cum_hours": 14.0
+  },
+  {
+   "level": 191,
+   "xp_to_next": 120000,
+   "mob_xp": 766,
+   "cum_hours": 14.22
+  },
+  {
+   "level": 192,
+   "xp_to_next": 120000,
+   "mob_xp": 771,
+   "cum_hours": 14.44
+  },
+  {
+   "level": 193,
+   "xp_to_next": 130000,
+   "mob_xp": 777,
+   "cum_hours": 14.67
+  },
+  {
+   "level": 194,
+   "xp_to_next": 130000,
+   "mob_xp": 782,
+   "cum_hours": 14.9
+  },
+  {
+   "level": 195,
+   "xp_to_next": 130000,
+   "mob_xp": 787,
+   "cum_hours": 15.13
+  },
+  {
+   "level": 196,
+   "xp_to_next": 140000,
+   "mob_xp": 792,
+   "cum_hours": 15.38
+  },
+  {
+   "level": 197,
+   "xp_to_next": 140000,
+   "mob_xp": 797,
+   "cum_hours": 15.62
+  },
+  {
+   "level": 198,
+   "xp_to_next": 140000,
+   "mob_xp": 803,
+   "cum_hours": 15.86
+  },
+  {
+   "level": 199,
+   "xp_to_next": 140000,
+   "mob_xp": 808,
+   "cum_hours": 16.1
+  },
+  {
+   "level": 200,
+   "xp_to_next": 150000,
+   "mob_xp": 813,
+   "cum_hours": 16.36
+  },
+  {
+   "level": 201,
+   "xp_to_next": 150000,
+   "mob_xp": 819,
+   "cum_hours": 16.61
+  },
+  {
+   "level": 202,
+   "xp_to_next": 150000,
+   "mob_xp": 824,
+   "cum_hours": 16.87
+  },
+  {
+   "level": 203,
+   "xp_to_next": 160000,
+   "mob_xp": 829,
+   "cum_hours": 17.13
+  },
+  {
+   "level": 204,
+   "xp_to_next": 160000,
+   "mob_xp": 834,
+   "cum_hours": 17.4
+  },
+  {
+   "level": 205,
+   "xp_to_next": 160000,
+   "mob_xp": 840,
+   "cum_hours": 17.66
+  },
+  {
+   "level": 206,
+   "xp_to_next": 170000,
+   "mob_xp": 845,
+   "cum_hours": 17.94
+  },
+  {
+   "level": 207,
+   "xp_to_next": 170000,
+   "mob_xp": 850,
+   "cum_hours": 18.22
+  },
+  {
+   "level": 208,
+   "xp_to_next": 180000,
+   "mob_xp": 856,
+   "cum_hours": 18.51
+  },
+  {
+   "level": 209,
+   "xp_to_next": 180000,
+   "mob_xp": 861,
+   "cum_hours": 18.8
+  },
+  {
+   "level": 210,
+   "xp_to_next": 180000,
+   "mob_xp": 866,
+   "cum_hours": 19.09
+  },
+  {
+   "level": 211,
+   "xp_to_next": 190000,
+   "mob_xp": 872,
+   "cum_hours": 19.4
+  },
+  {
+   "level": 212,
+   "xp_to_next": 190000,
+   "mob_xp": 877,
+   "cum_hours": 19.7
+  },
+  {
+   "level": 213,
+   "xp_to_next": 190000,
+   "mob_xp": 883,
+   "cum_hours": 20.0
+  },
+  {
+   "level": 214,
+   "xp_to_next": 200000,
+   "mob_xp": 888,
+   "cum_hours": 20.31
+  },
+  {
+   "level": 215,
+   "xp_to_next": 200000,
+   "mob_xp": 893,
+   "cum_hours": 20.62
+  },
+  {
+   "level": 216,
+   "xp_to_next": 210000,
+   "mob_xp": 899,
+   "cum_hours": 20.94
+  },
+  {
+   "level": 217,
+   "xp_to_next": 210000,
+   "mob_xp": 904,
+   "cum_hours": 21.27
+  },
+  {
+   "level": 218,
+   "xp_to_next": 220000,
+   "mob_xp": 910,
+   "cum_hours": 21.6
+  },
+  {
+   "level": 219,
+   "xp_to_next": 220000,
+   "mob_xp": 915,
+   "cum_hours": 21.94
+  },
+  {
+   "level": 220,
+   "xp_to_next": 220000,
+   "mob_xp": 921,
+   "cum_hours": 22.27
+  },
+  {
+   "level": 221,
+   "xp_to_next": 230000,
+   "mob_xp": 926,
+   "cum_hours": 22.61
+  },
+  {
+   "level": 222,
+   "xp_to_next": 230000,
+   "mob_xp": 931,
+   "cum_hours": 22.96
+  },
+  {
+   "level": 223,
+   "xp_to_next": 240000,
+   "mob_xp": 937,
+   "cum_hours": 23.31
+  },
+  {
+   "level": 224,
+   "xp_to_next": 240000,
+   "mob_xp": 942,
+   "cum_hours": 23.67
+  },
+  {
+   "level": 225,
+   "xp_to_next": 250000,
+   "mob_xp": 948,
+   "cum_hours": 24.03
+  },
+  {
+   "level": 226,
+   "xp_to_next": 250000,
+   "mob_xp": 953,
+   "cum_hours": 24.4
+  },
+  {
+   "level": 227,
+   "xp_to_next": 260000,
+   "mob_xp": 959,
+   "cum_hours": 24.77
+  },
+  {
+   "level": 228,
+   "xp_to_next": 260000,
+   "mob_xp": 964,
+   "cum_hours": 25.15
+  },
+  {
+   "level": 229,
+   "xp_to_next": 270000,
+   "mob_xp": 970,
+   "cum_hours": 25.53
+  },
+  {
+   "level": 230,
+   "xp_to_next": 280000,
+   "mob_xp": 975,
+   "cum_hours": 25.93
+  },
+  {
+   "level": 231,
+   "xp_to_next": 280000,
+   "mob_xp": 981,
+   "cum_hours": 26.33
+  },
+  {
+   "level": 232,
+   "xp_to_next": 290000,
+   "mob_xp": 987,
+   "cum_hours": 26.74
+  },
+  {
+   "level": 233,
+   "xp_to_next": 290000,
+   "mob_xp": 992,
+   "cum_hours": 27.14
+  },
+  {
+   "level": 234,
+   "xp_to_next": 300000,
+   "mob_xp": 998,
+   "cum_hours": 27.56
+  },
+  {
+   "level": 235,
+   "xp_to_next": 310000,
+   "mob_xp": 1003,
+   "cum_hours": 27.99
+  },
+  {
+   "level": 236,
+   "xp_to_next": 310000,
+   "mob_xp": 1009,
+   "cum_hours": 28.42
+  },
+  {
+   "level": 237,
+   "xp_to_next": 320000,
+   "mob_xp": 1014,
+   "cum_hours": 28.85
+  },
+  {
+   "level": 238,
+   "xp_to_next": 320000,
+   "mob_xp": 1020,
+   "cum_hours": 29.29
+  },
+  {
+   "level": 239,
+   "xp_to_next": 330000,
+   "mob_xp": 1026,
+   "cum_hours": 29.74
+  },
+  {
+   "level": 240,
+   "xp_to_next": 340000,
+   "mob_xp": 1031,
+   "cum_hours": 30.2
+  },
+  {
+   "level": 241,
+   "xp_to_next": 340000,
+   "mob_xp": 1037,
+   "cum_hours": 30.65
+  },
+  {
+   "level": 242,
+   "xp_to_next": 350000,
+   "mob_xp": 1042,
+   "cum_hours": 31.12
+  },
+  {
+   "level": 243,
+   "xp_to_next": 360000,
+   "mob_xp": 1048,
+   "cum_hours": 31.59
+  },
+  {
+   "level": 244,
+   "xp_to_next": 370000,
+   "mob_xp": 1054,
+   "cum_hours": 32.08
+  },
+  {
+   "level": 245,
+   "xp_to_next": 370000,
+   "mob_xp": 1059,
+   "cum_hours": 32.57
+  },
+  {
+   "level": 246,
+   "xp_to_next": 380000,
+   "mob_xp": 1065,
+   "cum_hours": 33.06
+  },
+  {
+   "level": 247,
+   "xp_to_next": 390000,
+   "mob_xp": 1071,
+   "cum_hours": 33.57
+  },
+  {
+   "level": 248,
+   "xp_to_next": 400000,
+   "mob_xp": 1076,
+   "cum_hours": 34.08
+  },
+  {
+   "level": 249,
+   "xp_to_next": 400000,
+   "mob_xp": 1082,
+   "cum_hours": 34.6
+  },
+  {
+   "level": 250,
+   "xp_to_next": 410000,
+   "mob_xp": 1088,
+   "cum_hours": 35.12
+  },
+  {
+   "level": 251,
+   "xp_to_next": 420000,
+   "mob_xp": 1093,
+   "cum_hours": 35.66
+  },
+  {
+   "level": 252,
+   "xp_to_next": 430000,
+   "mob_xp": 1099,
+   "cum_hours": 36.2
+  },
+  {
+   "level": 253,
+   "xp_to_next": 440000,
+   "mob_xp": 1105,
+   "cum_hours": 36.75
+  },
+  {
+   "level": 254,
+   "xp_to_next": 450000,
+   "mob_xp": 1111,
+   "cum_hours": 37.31
+  },
+  {
+   "level": 255,
+   "xp_to_next": 460000,
+   "mob_xp": 1116,
+   "cum_hours": 37.89
+  },
+  {
+   "level": 256,
+   "xp_to_next": 460000,
+   "mob_xp": 1122,
+   "cum_hours": 38.46
+  },
+  {
+   "level": 257,
+   "xp_to_next": 470000,
+   "mob_xp": 1128,
+   "cum_hours": 39.03
+  },
+  {
+   "level": 258,
+   "xp_to_next": 480000,
+   "mob_xp": 1133,
+   "cum_hours": 39.62
+  },
+  {
+   "level": 259,
+   "xp_to_next": 490000,
+   "mob_xp": 1139,
+   "cum_hours": 40.22
+  },
+  {
+   "level": 260,
+   "xp_to_next": 500000,
+   "mob_xp": 1145,
+   "cum_hours": 40.83
+  },
+  {
+   "level": 261,
+   "xp_to_next": 510000,
+   "mob_xp": 1151,
+   "cum_hours": 41.44
+  },
+  {
+   "level": 262,
+   "xp_to_next": 520000,
+   "mob_xp": 1157,
+   "cum_hours": 42.07
+  },
+  {
+   "level": 263,
+   "xp_to_next": 530000,
+   "mob_xp": 1162,
+   "cum_hours": 42.7
+  },
+  {
+   "level": 264,
+   "xp_to_next": 540000,
+   "mob_xp": 1168,
+   "cum_hours": 43.34
+  },
+  {
+   "level": 265,
+   "xp_to_next": 560000,
+   "mob_xp": 1174,
+   "cum_hours": 44.01
+  },
+  {
+   "level": 266,
+   "xp_to_next": 570000,
+   "mob_xp": 1180,
+   "cum_hours": 44.68
+  },
+  {
+   "level": 267,
+   "xp_to_next": 580000,
+   "mob_xp": 1186,
+   "cum_hours": 45.36
+  },
+  {
+   "level": 268,
+   "xp_to_next": 590000,
+   "mob_xp": 1191,
+   "cum_hours": 46.04
+  },
+  {
+   "level": 269,
+   "xp_to_next": 600000,
+   "mob_xp": 1197,
+   "cum_hours": 46.74
+  },
+  {
+   "level": 270,
+   "xp_to_next": 610000,
+   "mob_xp": 1203,
+   "cum_hours": 47.44
+  },
+  {
+   "level": 271,
+   "xp_to_next": 620000,
+   "mob_xp": 1209,
+   "cum_hours": 48.16
+  },
+  {
+   "level": 272,
+   "xp_to_next": 640000,
+   "mob_xp": 1215,
+   "cum_hours": 48.89
+  },
+  {
+   "level": 273,
+   "xp_to_next": 650000,
+   "mob_xp": 1221,
+   "cum_hours": 49.63
+  },
+  {
+   "level": 274,
+   "xp_to_next": 660000,
+   "mob_xp": 1226,
+   "cum_hours": 50.37
+  },
+  {
+   "level": 275,
+   "xp_to_next": 670000,
+   "mob_xp": 1232,
+   "cum_hours": 51.13
+  },
+  {
+   "level": 276,
+   "xp_to_next": 690000,
+   "mob_xp": 1238,
+   "cum_hours": 51.9
+  },
+  {
+   "level": 277,
+   "xp_to_next": 700000,
+   "mob_xp": 1244,
+   "cum_hours": 52.69
+  },
+  {
+   "level": 278,
+   "xp_to_next": 720000,
+   "mob_xp": 1250,
+   "cum_hours": 53.49
+  },
+  {
+   "level": 279,
+   "xp_to_next": 730000,
+   "mob_xp": 1256,
+   "cum_hours": 54.29
+  },
+  {
+   "level": 280,
+   "xp_to_next": 740000,
+   "mob_xp": 1262,
+   "cum_hours": 55.11
+  },
+  {
+   "level": 281,
+   "xp_to_next": 760000,
+   "mob_xp": 1268,
+   "cum_hours": 55.94
+  },
+  {
+   "level": 282,
+   "xp_to_next": 770000,
+   "mob_xp": 1274,
+   "cum_hours": 56.78
+  },
+  {
+   "level": 283,
+   "xp_to_next": 790000,
+   "mob_xp": 1280,
+   "cum_hours": 57.64
+  },
+  {
+   "level": 284,
+   "xp_to_next": 800000,
+   "mob_xp": 1286,
+   "cum_hours": 58.5
+  },
+  {
+   "level": 285,
+   "xp_to_next": 820000,
+   "mob_xp": 1292,
+   "cum_hours": 59.38
+  },
+  {
+   "level": 286,
+   "xp_to_next": 840000,
+   "mob_xp": 1297,
+   "cum_hours": 60.28
+  },
+  {
+   "level": 287,
+   "xp_to_next": 850000,
+   "mob_xp": 1303,
+   "cum_hours": 61.19
+  },
+  {
+   "level": 288,
+   "xp_to_next": 870000,
+   "mob_xp": 1309,
+   "cum_hours": 62.11
+  },
+  {
+   "level": 289,
+   "xp_to_next": 890000,
+   "mob_xp": 1315,
+   "cum_hours": 63.05
+  },
+  {
+   "level": 290,
+   "xp_to_next": 900000,
+   "mob_xp": 1321,
+   "cum_hours": 64.0
+  },
+  {
+   "level": 291,
+   "xp_to_next": 920000,
+   "mob_xp": 1327,
+   "cum_hours": 64.96
+  },
+  {
+   "level": 292,
+   "xp_to_next": 940000,
+   "mob_xp": 1333,
+   "cum_hours": 65.94
+  },
+  {
+   "level": 293,
+   "xp_to_next": 960000,
+   "mob_xp": 1339,
+   "cum_hours": 66.93
+  },
+  {
+   "level": 294,
+   "xp_to_next": 970000,
+   "mob_xp": 1345,
+   "cum_hours": 67.94
+  },
+  {
+   "level": 295,
+   "xp_to_next": 990000,
+   "mob_xp": 1351,
+   "cum_hours": 68.95
+  },
+  {
+   "level": 296,
+   "xp_to_next": 1000000,
+   "mob_xp": 1357,
+   "cum_hours": 69.98
+  },
+  {
+   "level": 297,
+   "xp_to_next": 1000000,
+   "mob_xp": 1363,
+   "cum_hours": 71.0
+  },
+  {
+   "level": 298,
+   "xp_to_next": 1100000,
+   "mob_xp": 1369,
+   "cum_hours": 72.11
+  },
+  {
+   "level": 299,
+   "xp_to_next": 1100000,
+   "mob_xp": 1376,
+   "cum_hours": 73.22
+  },
+  {
+   "level": 300,
+   "xp_to_next": 1100000,
+   "mob_xp": 1382,
+   "cum_hours": 74.33
+  },
+  {
+   "level": 301,
+   "xp_to_next": 1100000,
+   "mob_xp": 1388,
+   "cum_hours": 75.43
+  },
+  {
+   "level": 302,
+   "xp_to_next": 1100000,
+   "mob_xp": 1394,
+   "cum_hours": 76.53
+  },
+  {
+   "level": 303,
+   "xp_to_next": 1200000,
+   "mob_xp": 1400,
+   "cum_hours": 77.72
+  },
+  {
+   "level": 304,
+   "xp_to_next": 1200000,
+   "mob_xp": 1406,
+   "cum_hours": 78.9
+  },
+  {
+   "level": 305,
+   "xp_to_next": 1200000,
+   "mob_xp": 1412,
+   "cum_hours": 80.08
+  },
+  {
+   "level": 306,
+   "xp_to_next": 1200000,
+   "mob_xp": 1418,
+   "cum_hours": 81.26
+  },
+  {
+   "level": 307,
+   "xp_to_next": 1200000,
+   "mob_xp": 1424,
+   "cum_hours": 82.43
+  },
+  {
+   "level": 308,
+   "xp_to_next": 1300000,
+   "mob_xp": 1430,
+   "cum_hours": 83.69
+  },
+  {
+   "level": 309,
+   "xp_to_next": 1300000,
+   "mob_xp": 1436,
+   "cum_hours": 84.95
+  },
+  {
+   "level": 310,
+   "xp_to_next": 1300000,
+   "mob_xp": 1442,
+   "cum_hours": 86.2
+  },
+  {
+   "level": 311,
+   "xp_to_next": 1300000,
+   "mob_xp": 1449,
+   "cum_hours": 87.45
+  },
+  {
+   "level": 312,
+   "xp_to_next": 1400000,
+   "mob_xp": 1455,
+   "cum_hours": 88.78
+  },
+  {
+   "level": 313,
+   "xp_to_next": 1400000,
+   "mob_xp": 1461,
+   "cum_hours": 90.11
+  },
+  {
+   "level": 314,
+   "xp_to_next": 1400000,
+   "mob_xp": 1467,
+   "cum_hours": 91.44
+  },
+  {
+   "level": 315,
+   "xp_to_next": 1500000,
+   "mob_xp": 1473,
+   "cum_hours": 92.85
+  },
+  {
+   "level": 316,
+   "xp_to_next": 1500000,
+   "mob_xp": 1479,
+   "cum_hours": 94.26
+  },
+  {
+   "level": 317,
+   "xp_to_next": 1500000,
+   "mob_xp": 1485,
+   "cum_hours": 95.66
+  },
+  {
+   "level": 318,
+   "xp_to_next": 1500000,
+   "mob_xp": 1492,
+   "cum_hours": 97.06
+  },
+  {
+   "level": 319,
+   "xp_to_next": 1600000,
+   "mob_xp": 1498,
+   "cum_hours": 98.54
+  },
+  {
+   "level": 320,
+   "xp_to_next": 1600000,
+   "mob_xp": 1504,
+   "cum_hours": 100.02
+  },
+  {
+   "level": 321,
+   "xp_to_next": 1600000,
+   "mob_xp": 1510,
+   "cum_hours": 101.49
+  },
+  {
+   "level": 322,
+   "xp_to_next": 1700000,
+   "mob_xp": 1516,
+   "cum_hours": 103.05
+  },
+  {
+   "level": 323,
+   "xp_to_next": 1700000,
+   "mob_xp": 1523,
+   "cum_hours": 104.6
+  },
+  {
+   "level": 324,
+   "xp_to_next": 1700000,
+   "mob_xp": 1529,
+   "cum_hours": 106.14
+  },
+  {
+   "level": 325,
+   "xp_to_next": 1800000,
+   "mob_xp": 1535,
+   "cum_hours": 107.77
+  },
+  {
+   "level": 326,
+   "xp_to_next": 1800000,
+   "mob_xp": 1541,
+   "cum_hours": 109.4
+  },
+  {
+   "level": 327,
+   "xp_to_next": 1800000,
+   "mob_xp": 1548,
+   "cum_hours": 111.01
+  },
+  {
+   "level": 328,
+   "xp_to_next": 1900000,
+   "mob_xp": 1554,
+   "cum_hours": 112.71
+  },
+  {
+   "level": 329,
+   "xp_to_next": 1900000,
+   "mob_xp": 1560,
+   "cum_hours": 114.4
+  },
+  {
+   "level": 330,
+   "xp_to_next": 1900000,
+   "mob_xp": 1566,
+   "cum_hours": 116.09
+  },
+  {
+   "level": 331,
+   "xp_to_next": 2000000,
+   "mob_xp": 1573,
+   "cum_hours": 117.85
+  },
+  {
+   "level": 332,
+   "xp_to_next": 2000000,
+   "mob_xp": 1579,
+   "cum_hours": 119.61
+  },
+  {
+   "level": 333,
+   "xp_to_next": 2000000,
+   "mob_xp": 1585,
+   "cum_hours": 121.36
+  },
+  {
+   "level": 334,
+   "xp_to_next": 2100000,
+   "mob_xp": 1591,
+   "cum_hours": 123.2
+  },
+  {
+   "level": 335,
+   "xp_to_next": 2100000,
+   "mob_xp": 1598,
+   "cum_hours": 125.02
+  },
+  {
+   "level": 336,
+   "xp_to_next": 2200000,
+   "mob_xp": 1604,
+   "cum_hours": 126.93
+  },
+  {
+   "level": 337,
+   "xp_to_next": 2200000,
+   "mob_xp": 1610,
+   "cum_hours": 128.82
+  },
+  {
+   "level": 338,
+   "xp_to_next": 2200000,
+   "mob_xp": 1617,
+   "cum_hours": 130.71
+  },
+  {
+   "level": 339,
+   "xp_to_next": 2300000,
+   "mob_xp": 1623,
+   "cum_hours": 132.68
+  },
+  {
+   "level": 340,
+   "xp_to_next": 2300000,
+   "mob_xp": 1629,
+   "cum_hours": 134.64
+  },
+  {
+   "level": 341,
+   "xp_to_next": 2400000,
+   "mob_xp": 1635,
+   "cum_hours": 136.68
+  },
+  {
+   "level": 342,
+   "xp_to_next": 2400000,
+   "mob_xp": 1642,
+   "cum_hours": 138.71
+  },
+  {
+   "level": 343,
+   "xp_to_next": 2500000,
+   "mob_xp": 1648,
+   "cum_hours": 140.82
+  },
+  {
+   "level": 344,
+   "xp_to_next": 2500000,
+   "mob_xp": 1654,
+   "cum_hours": 142.92
+  },
+  {
+   "level": 345,
+   "xp_to_next": 2500000,
+   "mob_xp": 1661,
+   "cum_hours": 145.01
+  },
+  {
+   "level": 346,
+   "xp_to_next": 2600000,
+   "mob_xp": 1667,
+   "cum_hours": 147.18
+  },
+  {
+   "level": 347,
+   "xp_to_next": 2600000,
+   "mob_xp": 1674,
+   "cum_hours": 149.33
+  },
+  {
+   "level": 348,
+   "xp_to_next": 2700000,
+   "mob_xp": 1680,
+   "cum_hours": 151.56
+  },
+  {
+   "level": 349,
+   "xp_to_next": 2700000,
+   "mob_xp": 1686,
+   "cum_hours": 153.79
+  },
+  {
+   "level": 350,
+   "xp_to_next": 2800000,
+   "mob_xp": 1693,
+   "cum_hours": 156.09
+  },
+  {
+   "level": 351,
+   "xp_to_next": 2800000,
+   "mob_xp": 1699,
+   "cum_hours": 158.37
+  },
+  {
+   "level": 352,
+   "xp_to_next": 2900000,
+   "mob_xp": 1705,
+   "cum_hours": 160.74
+  },
+  {
+   "level": 353,
+   "xp_to_next": 3000000,
+   "mob_xp": 1712,
+   "cum_hours": 163.17
+  },
+  {
+   "level": 354,
+   "xp_to_next": 3000000,
+   "mob_xp": 1718,
+   "cum_hours": 165.6
+  },
+  {
+   "level": 355,
+   "xp_to_next": 3100000,
+   "mob_xp": 1725,
+   "cum_hours": 168.09
+  },
+  {
+   "level": 356,
+   "xp_to_next": 3100000,
+   "mob_xp": 1731,
+   "cum_hours": 170.58
+  },
+  {
+   "level": 357,
+   "xp_to_next": 3200000,
+   "mob_xp": 1737,
+   "cum_hours": 173.14
+  },
+  {
+   "level": 358,
+   "xp_to_next": 3200000,
+   "mob_xp": 1744,
+   "cum_hours": 175.69
+  },
+  {
+   "level": 359,
+   "xp_to_next": 3300000,
+   "mob_xp": 1750,
+   "cum_hours": 178.31
+  },
+  {
+   "level": 360,
+   "xp_to_next": 3400000,
+   "mob_xp": 1757,
+   "cum_hours": 180.99
+  },
+  {
+   "level": 361,
+   "xp_to_next": 3400000,
+   "mob_xp": 1763,
+   "cum_hours": 183.67
+  },
+  {
+   "level": 362,
+   "xp_to_next": 3500000,
+   "mob_xp": 1770,
+   "cum_hours": 186.42
+  },
+  {
+   "level": 363,
+   "xp_to_next": 3500000,
+   "mob_xp": 1776,
+   "cum_hours": 189.16
+  },
+  {
+   "level": 364,
+   "xp_to_next": 3600000,
+   "mob_xp": 1783,
+   "cum_hours": 191.96
+  },
+  {
+   "level": 365,
+   "xp_to_next": 3700000,
+   "mob_xp": 1789,
+   "cum_hours": 194.83
+  },
+  {
+   "level": 366,
+   "xp_to_next": 3800000,
+   "mob_xp": 1796,
+   "cum_hours": 197.77
+  },
+  {
+   "level": 367,
+   "xp_to_next": 3800000,
+   "mob_xp": 1802,
+   "cum_hours": 200.7
+  },
+  {
+   "level": 368,
+   "xp_to_next": 3900000,
+   "mob_xp": 1809,
+   "cum_hours": 203.69
+  },
+  {
+   "level": 369,
+   "xp_to_next": 4000000,
+   "mob_xp": 1815,
+   "cum_hours": 206.75
+  },
+  {
+   "level": 370,
+   "xp_to_next": 4000000,
+   "mob_xp": 1822,
+   "cum_hours": 209.8
+  },
+  {
+   "level": 371,
+   "xp_to_next": 4100000,
+   "mob_xp": 1828,
+   "cum_hours": 212.92
+  },
+  {
+   "level": 372,
+   "xp_to_next": 4200000,
+   "mob_xp": 1835,
+   "cum_hours": 216.1
+  },
+  {
+   "level": 373,
+   "xp_to_next": 4300000,
+   "mob_xp": 1841,
+   "cum_hours": 219.34
+  },
+  {
+   "level": 374,
+   "xp_to_next": 4300000,
+   "mob_xp": 1848,
+   "cum_hours": 222.57
+  },
+  {
+   "level": 375,
+   "xp_to_next": 4400000,
+   "mob_xp": 1854,
+   "cum_hours": 225.87
+  },
+  {
+   "level": 376,
+   "xp_to_next": 4500000,
+   "mob_xp": 1861,
+   "cum_hours": 229.23
+  },
+  {
+   "level": 377,
+   "xp_to_next": 4600000,
+   "mob_xp": 1867,
+   "cum_hours": 232.65
+  },
+  {
+   "level": 378,
+   "xp_to_next": 4700000,
+   "mob_xp": 1874,
+   "cum_hours": 236.13
+  },
+  {
+   "level": 379,
+   "xp_to_next": 4800000,
+   "mob_xp": 1880,
+   "cum_hours": 239.68
+  },
+  {
+   "level": 380,
+   "xp_to_next": 4800000,
+   "mob_xp": 1887,
+   "cum_hours": 243.21
+  },
+  {
+   "level": 381,
+   "xp_to_next": 4900000,
+   "mob_xp": 1893,
+   "cum_hours": 246.81
+  },
+  {
+   "level": 382,
+   "xp_to_next": 5000000,
+   "mob_xp": 1900,
+   "cum_hours": 250.46
+  },
+  {
+   "level": 383,
+   "xp_to_next": 5100000,
+   "mob_xp": 1907,
+   "cum_hours": 254.18
+  },
+  {
+   "level": 384,
+   "xp_to_next": 5200000,
+   "mob_xp": 1913,
+   "cum_hours": 257.95
+  },
+  {
+   "level": 385,
+   "xp_to_next": 5300000,
+   "mob_xp": 1920,
+   "cum_hours": 261.79
+  },
+  {
+   "level": 386,
+   "xp_to_next": 5400000,
+   "mob_xp": 1926,
+   "cum_hours": 265.68
+  },
+  {
+   "level": 387,
+   "xp_to_next": 5500000,
+   "mob_xp": 1933,
+   "cum_hours": 269.63
+  },
+  {
+   "level": 388,
+   "xp_to_next": 5600000,
+   "mob_xp": 1940,
+   "cum_hours": 273.64
+  },
+  {
+   "level": 389,
+   "xp_to_next": 5700000,
+   "mob_xp": 1946,
+   "cum_hours": 277.71
+  },
+  {
+   "level": 390,
+   "xp_to_next": 5800000,
+   "mob_xp": 1953,
+   "cum_hours": 281.83
+  },
+  {
+   "level": 391,
+   "xp_to_next": 5900000,
+   "mob_xp": 1959,
+   "cum_hours": 286.02
+  },
+  {
+   "level": 392,
+   "xp_to_next": 6000000,
+   "mob_xp": 1966,
+   "cum_hours": 290.26
+  },
+  {
+   "level": 393,
+   "xp_to_next": 6100000,
+   "mob_xp": 1973,
+   "cum_hours": 294.55
+  },
+  {
+   "level": 394,
+   "xp_to_next": 6200000,
+   "mob_xp": 1979,
+   "cum_hours": 298.9
+  },
+  {
+   "level": 395,
+   "xp_to_next": 6400000,
+   "mob_xp": 1986,
+   "cum_hours": 303.38
+  },
+  {
+   "level": 396,
+   "xp_to_next": 6500000,
+   "mob_xp": 1993,
+   "cum_hours": 307.91
+  },
+  {
+   "level": 397,
+   "xp_to_next": 6600000,
+   "mob_xp": 1999,
+   "cum_hours": 312.49
+  },
+  {
+   "level": 398,
+   "xp_to_next": 6700000,
+   "mob_xp": 2006,
+   "cum_hours": 317.13
+  },
+  {
+   "level": 399,
+   "xp_to_next": 6800000,
+   "mob_xp": 2013,
+   "cum_hours": 321.82
+  }
+ ],
+ "monsters": [
+  {
+   "level": 1,
+   "hp_normal": 59,
+   "hp_elite": 708,
+   "hp_zone_boss": 7080,
+   "hp_world_boss": 88500,
+   "par_atk": 18,
+   "par_def": 30
+  },
+  {
+   "level": 10,
+   "hp_normal": 168,
+   "hp_elite": 2016,
+   "hp_zone_boss": 20160,
+   "hp_world_boss": 252000,
+   "par_atk": 51,
+   "par_def": 84
+  },
+  {
+   "level": 20,
+   "hp_normal": 342,
+   "hp_elite": 4104,
+   "hp_zone_boss": 41040,
+   "hp_world_boss": 513000,
+   "par_atk": 103,
+   "par_def": 144
+  },
+  {
+   "level": 50,
+   "hp_normal": 1150,
+   "hp_elite": 13800,
+   "hp_zone_boss": 138000,
+   "hp_world_boss": 1725000,
+   "par_atk": 347,
+   "par_def": 324
+  },
+  {
+   "level": 100,
+   "hp_normal": 3322,
+   "hp_elite": 39864,
+   "hp_zone_boss": 398640,
+   "hp_world_boss": 4983000,
+   "par_atk": 1003,
+   "par_def": 624
+  },
+  {
+   "level": 150,
+   "hp_normal": 6400,
+   "hp_elite": 76800,
+   "hp_zone_boss": 768000,
+   "hp_world_boss": 9600000,
+   "par_atk": 1932,
+   "par_def": 924
+  },
+  {
+   "level": 200,
+   "hp_normal": 10300,
+   "hp_elite": 123600,
+   "hp_zone_boss": 1236000,
+   "hp_world_boss": 15450000,
+   "par_atk": 3109,
+   "par_def": 1224
+  },
+  {
+   "level": 300,
+   "hp_normal": 20364,
+   "hp_elite": 244368,
+   "hp_zone_boss": 2443680,
+   "hp_world_boss": 30546000,
+   "par_atk": 6148,
+   "par_def": 1824
+  },
+  {
+   "level": 400,
+   "hp_normal": 33216,
+   "hp_elite": 398592,
+   "hp_zone_boss": 3985920,
+   "hp_world_boss": 49824000,
+   "par_atk": 10027,
+   "par_def": 2424
+  }
+ ],
+ "combo_mv": 5.3,
+ "enhancement": {
+  "rates": {
+   "+7": 80,
+   "+8": 70,
+   "+9": 60,
+   "+10": 50,
+   "+11": 42,
+   "+12": 35,
+   "+13": 28,
+   "+14": 22,
+   "+15": 15
+  },
+  "sans_protection": {
+   "larmes": 187.9,
+   "coeurs": 0.0,
+   "essais": 67.7,
+   "larmes_par_palier": {
+    "+7": 1.2,
+    "+8": 1.4,
+    "+9": 1.6,
+    "+10": 3.8,
+    "+11": 4.4,
+    "+12": 5.1,
+    "+13": 110.4,
+    "+14": 46.7,
+    "+15": 13.2
+   },
+   "heures_de_farm": 52.2
+  },
+  "avec_coeur_de_forge": {
+   "larmes": 50.4,
+   "coeurs": 10.9,
+   "essais": 21.9,
+   "larmes_par_palier": {
+    "+7": 1.2,
+    "+8": 1.4,
+    "+9": 1.6,
+    "+10": 3.8,
+    "+11": 4.4,
+    "+12": 5.1,
+    "+13": 9.1,
+    "+14": 10.6,
+    "+15": 13.1
+   },
+   "heures_de_farm": 14.0
+  },
+  "larmes_par_heure": 3.6
+ },
+ "loot": {
+  "Monstre normal (3 % d'objet)": {
+   "jour": [
+    68,
+    24,
+    6.5,
+    1.4,
+    0.1,
+    0
+   ],
+   "nuit_x1.5": [
+    65.38,
+    23.08,
+    9.38,
+    2.02,
+    0.14,
+    0.0
+   ],
+   "lune_rouge_x2.5": [
+    60.71,
+    21.43,
+    14.51,
+    3.12,
+    0.22,
+    0.0
+   ]
+  },
+  "Élite (1 objet garanti)": {
+   "jour": [
+    30,
+    40,
+    22,
+    7,
+    1,
+    0
+   ],
+   "nuit_x1.5": [
+    26.09,
+    34.78,
+    28.7,
+    9.13,
+    1.3,
+    0.0
+   ],
+   "lune_rouge_x2.5": [
+    20.69,
+    27.59,
+    37.93,
+    12.07,
+    1.72,
+    0.0
+   ]
+  },
+  "Boss de zone (3 objets)": {
+   "jour": [
+    0,
+    30,
+    45,
+    20,
+    4.5,
+    0.5
+   ],
+   "nuit_x1.5": [
+    0.0,
+    22.22,
+    50.0,
+    22.22,
+    5.0,
+    0.56
+   ],
+   "lune_rouge_x2.5": [
+    0.0,
+    14.63,
+    54.88,
+    24.39,
+    5.49,
+    0.61
+   ]
+  },
+  "Coffre de la Tour, /10 étages": {
+   "jour": [
+    0,
+    0,
+    40,
+    45,
+    14,
+    1
+   ],
+   "nuit_x1.5": [
+    0.0,
+    0.0,
+    40.0,
+    45.0,
+    14.0,
+    1.0
+   ],
+   "lune_rouge_x2.5": [
+    0.0,
+    0.0,
+    40.0,
+    45.0,
+    14.0,
+    1.0
+   ]
+  },
+  "Boss mondial (5 objets)": {
+   "jour": [
+    0,
+    0,
+    30,
+    45,
+    20,
+    5
+   ],
+   "nuit_x1.5": [
+    0.0,
+    0.0,
+    30.0,
+    45.0,
+    20.0,
+    5.0
+   ],
+   "lune_rouge_x2.5": [
+    0.0,
+    0.0,
+    30.0,
+    45.0,
+    20.0,
+    5.0
+   ]
+  }
+ },
+ "loot_per_hour": {
+  "objets_normaux": 21.6,
+  "excellents": 1.56,
+  "ancestraux": 0.202
+ }
+}
