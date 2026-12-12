@@ -12,7 +12,7 @@ inspiré du *feeling* des MMORPG dark fantasy des années 2000. Univers 100 % or
 | `prototype/index.html` | Prototype jouable web (Three.js) : Lame Écarlate, forêt de brume, 3 vagues, boss Mère-Ronces |
 | `unity/` | Squelette du projet Unity 6 : assemblies, Core, Data, Logic, tests EditMode |
 
-Le Game Design Document (livrable 1) et l'architecture (livrable 2) sont des documents Claude Docs ;
+Le Game Design Document (livrable 1), l'architecture (livrable 2) et la roadmap (livrable 4) sont des documents Claude Docs ;
 les chiffres du GDD viennent de `balance.json`.
 
 ## Régénérer les chiffres
@@ -26,4 +26,4 @@ python3 ashveil/design/balance.py
 1. Game Design Document : fait (v0.1)
 2. Architecture du projet : fait (document + squelette `unity/`)
 3. Vertical slice jouable : prototype web fait, portage Unity 6 à venir
-4. Roadmap jusqu'au lancement : à venir
+4. Roadmap jusqu'au lancement : fait (document Claude Docs)
